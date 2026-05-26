@@ -1,0 +1,11 @@
+{
+  "markdownlint.config": {
+    "MD022": false,
+    "MD032": false,
+    "MD029": false
+  },
+  "python.linting.pylintArgs": [
+    "--disable=C0114,C0116,C0301"
+  ],
+  "python.linting.enabled": true
+}
